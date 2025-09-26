@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Reddi Santosh</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Performance hint: defer non-critical JS -->
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Reddi Santosh</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section id="hero" class="hero section reveal">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="display-heading">Hi — I'm Santosh, a Front-end Developer</h1>
+          <p class="lead">I build accessible, performant, and delightful web experiences. I transform static resumes into dynamic portfolios.</p>
+          <p class="hero-cta">
+            <a class="btn btn-primary" href="#projects">See Projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <!-- <img src="https://via.placeholder.com/420x300.png?text=Portfolio+Preview" alt="Mockup screenshot of portfolio" /> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section reveal" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section-heading">About Me</h2>
+        <div class="about-grid">
+          <div>
+            <p>Hello! I'm a front-end developer focusing on performant interfaces, thoughtful interactions, and accessibility. I enjoy turning static resumes into living, interactive portfolios that communicate personality and craft.</p>
+            <ul>
+              <li>Location: Remote / India</li>
+              <li>Available: Freelance & Intern</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Quick Stats</h3>
+            <ul class="stats">
+              <li><strong>6</strong> months building web apps</li>
+              <li><strong>Accessibility-first</strong> design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section reveal" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-heading">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-block" data-animate>
+            <h3>Technical</h3>
+            <div class="skill-list">
+              <div class="skill">
+                <div class="skill-meta">
+                  <span>HTML</span>
+                  <span class="skill-percent" aria-hidden="true">95%</span>
+                </div>
+                <div class="skill-bar" data-value="95" aria-hidden="true">
+                  <span class="skill-fill" style="width:0%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-meta">
+                  <span>CSS (Grid/Flex/Animation)</span>
+                  <span class="skill-percent" aria-hidden="true">90%</span>
+                </div>
+                <div class="skill-bar" data-value="90" aria-hidden="true">
+                  <span class="skill-fill" style="width:0%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-meta">
+                  <span>JavaScript</span>
+                  <span class="skill-percent" aria-hidden="true">65%</span>
+                </div>
+                <div class="skill-bar" data-value="85" aria-hidden="true">
+                  <span class="skill-fill" style="width:0%"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block" data-animate>
+            <h3>Other</h3>
+            <div class="skill-chips" aria-hidden="true">
+              <button class="chip" data-prop="80">Responsive</button>
+              <button class="chip" data-prop="75">Performance</button>
+              <button class="chip" data-prop="70">Testing</button>
+              <button class="chip" data-prop="65">Design Systems</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section reveal" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-heading">Projects</h2>
+        <p class="muted">Interactive project cards. Click to open details. All projects are examples.</p>
+
+        <div class="project-grid" role="list">
+          <!-- Project 1 -->
+          <article class="project-card" role="listitem" tabindex="0" data-project='{"title":"Resume → Portfolio","desc":"Converts a static resume into a single-page interactive portfolio with smooth animations and accessible navigation.","tech":["HTML","CSS","JS","ARIA"],"live":"https://example.com","code":"https://github.com/example/resume-portfolio"}'>
+            <div class="card-inner">
+              <h3 class="project-title">Weather Forecast API</h3>
+              <p class="project-desc">Built a Python-based Weather Forecast API that provides real-time and future weather updates for any location. Integrated external services to ensure accurate and reliable data delivery.</p>
+              <div class="tech">
+                <span>Python</span><span>PyQt5</span><span>API</span>
+              </div>
+              <div class="card-actions">
+                <!-- <a class="btn btn-sm" href="https://example.com" target="_blank" rel="noopener noreferrer">Live</a> -->
+                <a class="btn btn-sm btn-outline" href="https://github.com/santoshreddi-631/Weather-App-API" target="_blank" rel="noopener noreferrer">Code</a>
+                <!-- <button class="btn btn-sm btn-secondary view-details" aria-haspopup="dialog">Details</button> -->
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" role="listitem" tabindex="0" data-project='{"title":"Accessible UI Kit","desc":"A lightweight accessible UI kit and component playground with ready-to-use patterns.","tech":["CSS","Design System","Docs"],"live":"https://example.com/ui-kit","code":"https://github.com/example/ui-kit"}'>
+            <div class="card-inner">
+              <h3 class="project-title">Digital-Clock</h3>
+              <p class="project-desc">My Python digital clock project uses PyQt5 to create a sleek, responsive GUI that displays the current time. It updates every second using QTimer, showcasing real-time functionality and PyQt5 widget integration.
+</p>
+              <div class="tech">
+                <span>Python</span><span>PyQt5</span>
+              </div>
+              <div class="card-actions">
+                <!-- <a class="btn btn-sm" href="https://example.com/ui-kit" target="_blank" rel="noopener noreferrer">Live</a> -->
+                <a class="btn btn-sm btn-outline" href="https://github.com/santoshreddi-631/Digital-clock-PyQt5" target="_blank" rel="noopener noreferrer">Code</a>
+                <!-- <button class="btn btn-sm btn-secondary view-details" aria-haspopup="dialog">Details</button> -->
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" role="listitem" tabindex="0" data-project='{"title":"Micro Animations","desc":"A tiny library for performant micro-animations and reveal utilities using IntersectionObserver.","tech":["JS","Animation"],"live":"https://example.com/anim","code":"https://github.com/example/micro-anim"}'>
+            <div class="card-inner">
+              <h3 class="project-title">Message En-Decrption</h3>
+              <p class="project-desc">This Python project encrypts and decrypts messages to ensure secure communication. It showcases basic cryptographic logic using simple algorithms.</p>
+              <div class="tech">
+                <span>Python</span><span>Encryption</span><span>Decryption</span>
+              </div>
+              <div class="card-actions">
+                <!-- <a class="btn btn-sm" href="https://example.com/anim" target="_blank" rel="noopener noreferrer">Live</a> -->
+                <a class="btn btn-sm btn-outline" href="https://github.com/santoshreddi-631/Message-Encrption" target="_blank" rel="noopener noreferrer">Code</a>
+                <!-- <button class="btn btn-sm btn-secondary view-details" aria-haspopup="dialog">Details</button> -->
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Project Detail Modal (hidden until open) -->
+      <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-backdrop" data-dismiss></div>
+        <div class="modal-panel" role="document">
+          <header class="modal-header">
+            <h3 id="modal-title">Project Title</h3>
+            <button class="modal-close" aria-label="Close project details" title="Close (Esc)">✕</button>
+          </header>
+          <div class="modal-body" id="modal-body">
+            <!-- filled by JS -->
+            <p class="muted">Loading…</p>
+          </div>
+          <footer class="modal-footer">
+            <a class="btn" id="modal-live" target="_blank" rel="noopener noreferrer">View Live</a>
+            <a class="btn btn-outline" id="modal-code" target="_blank" rel="noopener noreferrer">View Code</a>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section reveal" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-heading">Contact</h2>
+        <p class="muted">Have a project or just want to say hello? Fill out the form — submission is simulated.</p>
+
+        <form id="contact-form" class="contact-form" novalidate aria-describedby="contact-note">
+          <div id="contact-note" class="sr-only">Fields marked with * are required.</div>
+
+          <div class="form-row">
+            <label for="name">Name *</label>
+            <input id="name" name="name" type="text" required minlength="2" placeholder="Your name" />
+            <div class="field-error" id="err-name" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            <div class="field-error" id="err-email" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Tell me about your project or question..."></textarea>
+            <div class="field-error" id="err-message" aria-live="polite"></div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" id="submit-btn" type="submit">Send Message</button>
+            <div id="form-status" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Reddi Santosh — Built with HTML, CSS &amp; JavaScript</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#hero">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Live region for error/success messages handled by JS (keeps markup minimal) -->
+
+</body>
+</html>
